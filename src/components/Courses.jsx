@@ -1,6 +1,6 @@
 import SectionHeader from "./SectionHeader";
 import { coursesData } from "./data";
-import Course from "./course";
+import Course from "./Course";
 
 
 
